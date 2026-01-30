@@ -1,0 +1,4 @@
+[core]
+    remote = ujjawal
+['remote "ujjawal"']
+    url = s3://dvc-demo1
